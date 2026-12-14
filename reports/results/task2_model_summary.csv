@@ -1,0 +1,13 @@
+item,value
+alpha,1000.0
+window,all history
+dev_mae_365,515.3048328174575
+dev_mae_all,515.640323572768
+mae_diff,-204.30862750235022
+mae_diff_lo,-279.3973878435586
+mae_diff_hi,-132.80192583410542
+weeks_ridge_better,41
+weeks,51
+interval_coverage_pct,84.0
+published_range_winter_coverage_pct,71.42857142857143
+published_range_winter_days,105

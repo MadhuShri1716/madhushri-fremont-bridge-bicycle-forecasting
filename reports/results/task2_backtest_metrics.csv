@@ -1,0 +1,15 @@
+subset,model,days,MAE,WAPE_pct,bias_pct
+development year,ridge,364,515.6403,18.339,-2.5764
+development year,seasonal_naive,364,652.8791,23.22,-0.0377
+test year,ridge,350,579.9999,16.823,-2.379
+test year,seasonal_naive,350,784.3086,22.749,-0.264
+"test year, templated days not scored",ridge,305,615.2111,16.5336,-2.1776
+"test year, templated days not scored",seasonal_naive,305,825.9934,22.1983,0.0552
+"test year, templated days not trained on or scored",ridge,305,613.9857,16.5006,-1.8161
+"test year, templated days not trained on or scored",seasonal_naive,305,825.9934,22.1983,0.0552
+"test year, holidays not scored",ridge,338,564.6564,16.1912,-1.994
+"test year, holidays not scored",seasonal_naive,338,767.6775,22.0127,-1.2886
+"test year, November and December",ridge,46,402.8517,21.6004,0.9382
+"test year, November and December",seasonal_naive,46,592.0652,31.7458,9.4614
+"test year, 365-day window (not used)",ridge,350,602.3073,17.47,-3.1645
+"test year, 365-day window (not used)",seasonal_naive,350,784.3086,22.749,-0.264

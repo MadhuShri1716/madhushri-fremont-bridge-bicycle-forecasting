@@ -1,0 +1,8 @@
+# Recruitment brief (not for upload)
+*.pptx
+~$*
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
