@@ -1,0 +1,25 @@
+weeks,grouping,holiday_shape,hours,MAE,WAPE_pct,bias_pct
+2,each weekday,own weekday,8014,27.6825,23.7723,-3.6203
+2,each weekday,Sunday,8014,27.5129,23.6267,-3.6203
+2,Mon-Thu pooled,own weekday,8014,27.0519,23.2308,-3.6203
+2,Mon-Thu pooled,Sunday,8014,26.8788,23.0821,-3.6203
+3,each weekday,own weekday,8014,27.3147,23.4564,-3.6203
+3,each weekday,Sunday,8014,27.1078,23.2788,-3.6203
+3,Mon-Thu pooled,own weekday,8014,27.0152,23.1992,-3.6203
+3,Mon-Thu pooled,Sunday,8014,26.8109,23.0238,-3.6203
+4,each weekday,own weekday,8014,27.3169,23.4583,-3.6202
+4,each weekday,Sunday,8014,27.1277,23.2958,-3.6202
+4,Mon-Thu pooled,own weekday,8014,27.0896,23.2631,-3.6202
+4,Mon-Thu pooled,Sunday,8014,26.8879,23.0899,-3.6202
+8,each weekday,own weekday,8014,28.0069,24.0509,-3.6201
+8,each weekday,Sunday,8014,27.8087,23.8806,-3.6201
+8,Mon-Thu pooled,own weekday,8014,27.9626,24.0129,-3.6201
+8,Mon-Thu pooled,Sunday,8014,27.7542,23.8338,-3.6201
+12,each weekday,own weekday,8014,28.825,24.7534,-3.6203
+12,each weekday,Sunday,8014,28.6365,24.5915,-3.6203
+12,Mon-Thu pooled,own weekday,8014,28.8184,24.7478,-3.6203
+12,Mon-Thu pooled,Sunday,8014,28.6208,24.5781,-3.6203
+26,each weekday,own weekday,8014,30.8531,26.495,-3.6203
+26,each weekday,Sunday,8014,30.6559,26.3257,-3.6203
+26,Mon-Thu pooled,own weekday,8014,30.8693,26.5089,-3.6203
+26,Mon-Thu pooled,Sunday,8014,30.6648,26.3334,-3.6203

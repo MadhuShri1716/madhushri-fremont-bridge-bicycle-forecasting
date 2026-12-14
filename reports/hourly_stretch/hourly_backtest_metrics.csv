@@ -1,0 +1,15 @@
+subset,method,hours,MAE,WAPE_pct,bias_pct
+development year,model,8014,26.8109,23.0238,-3.6203
+development year,seasonal_naive,8014,32.9203,28.2702,-0.7061
+"development year, December 2024",model,696,21.2955,37.1665,6.8061
+"development year, December 2024",seasonal_naive,696,27.3779,47.782,13.062
+test year,model,7386,32.4351,20.9235,-2.1972
+test year,seasonal_naive,7386,42.1232,27.1732,0.1859
+"test year, including templated hours",model,8466,30.5157,21.2326,-2.3957
+"test year, including templated hours",seasonal_naive,8466,39.4172,27.4262,-0.1384
+"test year, 06:00 to 21:59",model,4930,44.084,20.3549,-2.1075
+"test year, 06:00 to 21:59",seasonal_naive,4930,58.0911,26.8224,0.2685
+"test year, 22:00 to 05:59",model,2456,9.0518,28.7839,-3.4374
+"test year, 22:00 to 05:59",seasonal_naive,2456,10.0704,32.023,-0.9568
+"test year, November to February",model,1508,34.4193,32.0706,-13.1599
+"test year, November to February",seasonal_naive,1508,41.8972,39.0382,0.7235

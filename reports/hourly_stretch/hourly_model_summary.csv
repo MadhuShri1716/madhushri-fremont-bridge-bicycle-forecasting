@@ -1,0 +1,17 @@
+item,value
+weeks,3
+grouping,Mon-Thu pooled
+holiday_shape,Sunday
+daily_alpha,1000.0
+daily_window,all history
+mae_diff,-9.68812987976653
+mae_diff_lo,-12.953314992763003
+mae_diff_hi,-6.67745345975452
+weeks_model_better,39
+weeks_scored,46
+mae_complete_days,32.411865949561644
+mae_if_daily_total_known,19.50276864194076
+mean_actual_per_hour,155.0174654752234
+dev_range_coverage_pct,86.25778499864609
+published_range_winter_coverage_pct,66.3129973474801
+templated_days,75
